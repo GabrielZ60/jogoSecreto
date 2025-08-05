@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Meu jogo</title>
+        <link rel="stylesheet" href="stilo.css">
+    </head>
+    <body>
+        <div class="texto">
+         <h1>Bem vindo ao jogo do número secreto</h1>
+         <p>Digite seu palpite logo abaixo e clique em verificar!</p>
+        </div>
+
+         <div class="jogo">
+         <input type="number" id="palpite" placeholder="Diga seu palpite">
+         <button onclick="jogoSecreto()">verificar</button>
+         <button onclick="iniciarJogo()">Reiniciar</button>
+        </div>
+
+        <div>
+            <h3 class="msg1" id="msg"></h3>
+            <div class="img1" id="img1a"></div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

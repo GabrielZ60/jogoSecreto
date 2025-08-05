@@ -1,0 +1,27 @@
+body {
+    background-image: url('https://i.guim.co.uk/img/media/c6f7b43fa821d06fe1ab4311e558686529931492/168_84_1060_636/master/1060.jpg?width=700&quality=85&auto=format&fit=max&s=042a88bef130adc8935c1d9af80f5140');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.texto {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 50px;
+    margin-left: 80px;
+}
+
+.jogo {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 80px;
+}
+
+.img1 {
+    margin-left: 80px;
+    width: 500px;
+}
+
+.msg1 {
+    margin-top: 80px;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
